@@ -1,0 +1,16 @@
+{
+  "name": "honkai-chess-3d",
+  "version": "1.5.3",
+  "description": "Unofficial fan-made 3D chess game",
+  "author": "Fan project",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "latest",
+    "electron-builder": "latest"
+  },
+  "build": {
+    "productName": "Honkai Chess 3D",
+    "appId": "com.fanproject.honkaichess3d",
+    "win": { "target": "portable" }
+  }
+}
