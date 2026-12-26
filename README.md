@@ -1,2 +1,2 @@
-# houkai-chess-exe
-"Unofficial fan-made chess game"
+# houkai-chess-exe 1.5.1
+"Unofficial fan-made chess game
